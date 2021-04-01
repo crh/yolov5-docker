@@ -1,0 +1,31 @@
+Found customized run-detect.sh found, use it instead of this...
++ cd ./customized
++ ./run-detect.sh
++ cd ../customized/..
++ WEIGHTS=customized/SAFER_v5_run_035.pt
++ CONFIDENCE=0.50
++ SOURCE_IMAGES=data/images
++ '[' -d customized/images ']'
++ SOURCE_IMAGES=customized/images
++ python detect.py --source customized/images --weights customized/SAFER_v5_run_035.pt --conf-thres 0.50 --save-txt --save-conf
+Namespace(agnostic_nms=False, augment=False, classes=None, conf_thres=0.5, device='', exist_ok=False, img_size=640, iou_thres=0.45, name='exp', nosave=False, project='runs/detect', save_conf=True, save_txt=True, source='customized/images', update=False, view_img=False, weights=['customized/SAFER_v5_run_035.pt'])
+YOLOv5 🚀 v4.0-163-g50524e2 torch 1.8.1+cu102 CPU
+
+Fusing layers... 
+[W NNPACK.cpp:80] Could not initialize NNPACK! Reason: Unsupported hardware.
+Model Summary: 476 layers, 87346732 parameters, 0 gradients, 217.6 GFLOPS
+image 1/11 /usr/src/app/customized/images/DSC04049.JPG: 480x640 1 vagina, Done. (3.223s)
+image 2/11 /usr/src/app/customized/images/DSC04053.JPG: 480x640 1 vagina, 1 logo, Done. (3.250s)
+image 3/11 /usr/src/app/customized/images/DSC04498.JPG: 480x640 1 penis, 1 logo, Done. (3.316s)
+image 4/11 /usr/src/app/customized/images/IMG_1207.JPG: 640x480 1 adult_female, Done. (3.533s)
+image 5/11 /usr/src/app/customized/images/IMG_2027.JPG: 640x480 1 vagina, 2 breasts, 1 penis, 1 adult_female, Done. (3.482s)
+image 6/11 /usr/src/app/customized/images/IMG_E9011.JPG: 640x320 2 breasts, 1 adult_female, Done. (2.092s)
+image 7/11 /usr/src/app/customized/images/SI-2021-03-07 00-22-28.png: 320x640 1 adult_female, Done. (2.330s)
+image 8/11 /usr/src/app/customized/images/SR_2020-12-05 11-32-49.png: 640x416 1 penis, Done. (2.757s)
+image 9/11 /usr/src/app/customized/images/bus.jpg: 640x480 2 logos, 2 adult_males, Done. (2.995s)
+image 10/11 /usr/src/app/customized/images/movies-web-of-lies-01.png: 384x640 1 adult_male, 1 adult_female, Done. (2.617s)
+image 11/11 /usr/src/app/customized/images/zidane.jpg: 384x640 1 logo, 1 difficult_male, 2 adult_males, Done. (2.568s)
+Results saved to runs/detect/exp7
+11 labels saved to runs/detect/exp7/labels
+Done. (34.600s)
+
