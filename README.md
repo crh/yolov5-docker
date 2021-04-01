@@ -1,3 +1,41 @@
+# Yolov5 Docker (Python 3.8 build - CPU default)
+Simple BASH commands to Build, or Run.
+## Build
+```
+./build.sh
+```
+## Run (demo)
+It will download 'yolov5s.pt' on-the-fly to use.
+```
+./run.sh
+```
+
+## Run (into the Container)
+```
+./run.sh bash
+```
+The output will be your Host computer directory, "./runs"
+
+# Customized (Detect/Test)
+```
+1. Create a folder, "./customized" with whatever files and Shell script (detect.py or detect.sh) you want
+├── images
+│   ├── bus.jpg
+│   └── zidane.jpg
+├── requirements.txt
+├── run-detect.sh
+└── Whatever_Model_v5.pt
+
+2. (Enter the Container): ./run.sh bash
+3. Results outside the Container (in Host computer's currect yolov5-docker/runs directory) as below:
+./runs
+└── detect
+    ├── exp
+    │   ├── bus.jpg
+    │   ├── labels
+    │   └── zidane.jpg
+```
+# (Inherited from upstream)
 <a href="https://apps.apple.com/app/id1452689527" target="_blank">
 <img src="https://user-images.githubusercontent.com/26833433/98699617-a1595a00-2377-11eb-8145-fc674eb9b1a7.jpg" width="1000"></a>
 &nbsp

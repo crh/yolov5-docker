@@ -12,6 +12,9 @@ echo "... No customized/run-detect.sh found, use Demo run-detect.sh ..."
 # Downloading if not existing and needing it
 WEIGHTS_URL=https://github.com/ultralytics/yolov5/releases/download/v4.0/yolov5s.pt 
 
+echo
+echo ">>> Demo using yolov5s.pt Weights (trained model) ...."
+echo 
 
 wget ${WEIGHTS_URL}
 WEIGHTS=yolov5s.pt
