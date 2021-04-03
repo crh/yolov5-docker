@@ -28,10 +28,11 @@ You can use any Web-browsers to view the results folders, "./runs":
 ```
 http://0.0.0.0:18881/jetty_base/
 ```
-You can see the sample Web page in
+You can see the [sample Web page](https://github.com/DrSnowbird/yolov5-docker/blob/master/doc/yolov5-fileserver.png) in
 ```
 ./doc/yolov5-fileserver.png
 ```
+
 # Customized (Detect/Test)
 ```
 1. Create a folder, "./customized" with whatever files and Shell script (detect.py or detect.sh) you want
