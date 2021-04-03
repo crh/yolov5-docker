@@ -20,6 +20,8 @@
 *.data
 *.json
 
+!doc/yolov5-fileserver.png
+
 *.cfg
 !cfg/yolov3*.cfg
 
