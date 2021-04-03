@@ -51,6 +51,22 @@ services:
     # networks:
     #  - dev_network
 
+  yolov5-fileserver:
+    image: openkbs/jetty-fileserver
+    #build:
+    #  context: .
+    #  dockerfile: Dockerfile
+    container_name: yolov5-fileserver
+    environment:
+      - USER_ID=${USER_ID:-1000}
+      - GROUP_ID=${GROUP_ID:-1000}
+    env_file:
+      - .env
+    ports:
+      - 18881:8080
+    volumes:
+      - ./runs:/home/developer/jetty_base
+      
 #networks:
 #  dev_network:
 #    external:

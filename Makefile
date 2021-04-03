@@ -94,6 +94,9 @@ pull:
 up: build
 	sudo docker-compose up -d
 
+up-fileserver:
+	sudo docker-compose up -d yolov5-fileserver
+
 down:
 	sudo docker-compose down
 

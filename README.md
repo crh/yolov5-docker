@@ -1,5 +1,7 @@
-# Yolov5 Docker (Python 3.8 build - CPU default)
-Simple BASH commands to Build, or Run.
+# Yolov5 Docker (Python 3.8 build - CPU default) with Web File Server to view Results
+* Simple BASH commands to Build, or Run.
+* Jetty File Server to use Web Browsers for view the results.
+
 ## Build
 ```
 ./build.sh
@@ -16,6 +18,20 @@ It will download 'yolov5s.pt' on-the-fly to use.
 ```
 The output will be your Host computer directory, "./runs"
 
+## Start Web-based (Jetty) File Server to view the Results
+```
+make up-fileserver
+or
+sudo docker-compose up -d yolov5-fileserver
+```
+You can use any Web-browsers to view the results folders, "./runs":
+```
+http://0.0.0.0:18881/jetty_base/
+```
+You can see the sample Web page in
+```
+./doc/yolov5-fileserver.png
+```
 # Customized (Detect/Test)
 ```
 1. Create a folder, "./customized" with whatever files and Shell script (detect.py or detect.sh) you want
