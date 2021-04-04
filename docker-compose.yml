@@ -64,6 +64,7 @@ services:
       - .env
     ports:
       - 18881:8080
+    restart: always
     volumes:
       - ./runs:/home/developer/jetty_base
       

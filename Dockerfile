@@ -2,8 +2,10 @@
 #FROM nvcr.io/nvidia/pytorch:21.03-py3
 FROM python:3.8.8
 
+MAINTAINER DrSnowbird "DrSnowbird@openkbs.org"
+
 # Install linux packages
-RUN apt update && apt install -y zip htop screen libgl1-mesa-glx
+RUN apt update && apt install -y vim zip htop screen libgl1-mesa-glx
 
 # Install python dependencies
 COPY requirements.txt .
@@ -20,6 +22,7 @@ COPY . /usr/src/app
 # Set environment variables
 ENV HOME=/usr/src/app
 
+# Default run-detect.sh (It will detect the existence of ./customized/run-detect.sh, then run it instead)
 CMD ["/usr/src/app/run-detect.sh"]
 
 # ---------------------------------------------------  Extras Below  ---------------------------------------------------

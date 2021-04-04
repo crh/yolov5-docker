@@ -21,7 +21,7 @@
 *.json
 
 !doc/yolov5-fileserver.png
-
+**_SAVED
 *.cfg
 !cfg/yolov3*.cfg
 

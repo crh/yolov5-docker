@@ -18,7 +18,7 @@ data/samples/*
 **/*.onnx
 **/*.mlmodel
 **/*.torchscript
-
+!**/yolov5s.pt
 
 # Below Copied From .gitignore -----------------------------------------------------------------------------------------
 # Below Copied From .gitignore -----------------------------------------------------------------------------------------
@@ -214,3 +214,6 @@ com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 fabric.properties
+
+# Customized folder
+**/customized/
