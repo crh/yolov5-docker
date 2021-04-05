@@ -21,6 +21,9 @@ SOURCE_IMAGES=./images
 You can change to whatever images folder:
 ```
 SOURCE_IMAGES=./my_images
+(make sure you also change the volume mapping line as)
+(note: you need to use #VOLUMES_LIST as it is to work)
+#VOLUMES_LIST="./my_images:/usr/src/images ... (remaining setup)"
 ```
 2. If 'empty' in step 1, then it will use alternatives folders:
 - "./images", 
