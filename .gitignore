@@ -260,3 +260,4 @@ fabric.properties
 **/*.out
 **/*SAVE*/
 **/*OLD*/
+**/workspace*/

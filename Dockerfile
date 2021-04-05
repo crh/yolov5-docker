@@ -19,6 +19,7 @@ WORKDIR /usr/src/app
 
 # Copy contents
 COPY . /usr/src/app
+RUN ls -al /usr/src/app
 
 # Set environment variables
 ENV HOME=/usr/src/app
