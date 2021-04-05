@@ -18,7 +18,7 @@ data/samples/*
 **/*.onnx
 **/*.mlmodel
 **/*.torchscript
-!**/yolov5s.pt
+!**/weights/yolov5s.pt
 
 # Below Copied From .gitignore -----------------------------------------------------------------------------------------
 # Below Copied From .gitignore -----------------------------------------------------------------------------------------
@@ -217,3 +217,7 @@ fabric.properties
 
 # Customized folder
 **/customized/
+*.out
+**/*SAVE*/
+**/*OLD*/
+

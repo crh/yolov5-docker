@@ -7,10 +7,25 @@
 ./build.sh
 ```
 ## Run (demo)
-It will download 'yolov5s.pt' on-the-fly to use.
+* It will download 'yolov5s.pt' on-the-fly to use if not existing.
+
 ```
 ./run.sh
 ```
+## Images (Input folders)
+Input images folders following the sequence of checking (for not empty)
+1. '.env' file: 
+```
+SOURCE_IMAGES=./images
+```
+You can change to whatever images folder:
+```
+SOURCE_IMAGES=./my_images
+```
+2. If 'empty' in step 1, then it will use alternatives folders:
+- "./images", 
+- "./data/images"
+3. If none of above has images files found, it will abort. Exit 1
 
 ## Run (into the Container)
 ```

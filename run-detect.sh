@@ -37,13 +37,27 @@ echo "INPUT: OUPUT: CONFIDENCE: ${CONFIDENCE}"
 echo "------------------------------------------"
 echo "---- 4. INPUT: IMAGES: FOLDER: setup: ----"
 echo "------------------------------------------"
-SOURCE_IMAGES=${SOURCE_IMAGES:-./images}
-if [ -s ./images ]; then
-    SOURCE_IMAGES=./images
-    echo ">>>> FOUND: ${SOURCE_IMAGES} to use instead of 'data/images' directory"
+echo ">>>> INPUT: IMAGES: FOLDER: ${SOURCE_IMAGES}"
+echo ".... INPUT: IMAGES: CHECK: Any files in it? ...."
+MY_SOURCE_IMAGES=${SOURCE_IMAGES}
+if [ -n "$(ls -A ${SOURCE_IMAGES} 2>/dev/null)" ]; then
+   echo ".... INPUT: IMAGES: FOUND: ${SOURCE_IMAGES}: Not empty: OK to use."
 else
-    SOURCE_IMAGES=./data/images
-    echo ">>>> NOT FOUND: ./images not found -- USE: ./data/images' directory instead"
+    # no files in it
+    echo ".... INPUT: IMAGES: NOT FOUND: ${SOURCE_IMAGES} ! Use the 1st alternative folder: ./images/ (if not empty)"
+    if [ ${SOURCE_IMAGES} != "./image" ] && [ -n "$(ls -A ./images 2>/dev/null)" ]; then
+        SOURCE_IMAGES=./images
+        echo ">>>> INPUT: IMAGES: FOUND: ${SOURCE_IMAGES}: Not empty: OK to use."
+    else
+        echo ".... INPUT: IMAGES: NOT FOUND: ./images ! Use the 2nd alternative folder: ./data/images/ (if not empty)" 
+        SOURCE_IMAGES=./data/images
+        if [ -n "$(ls -A ./data/images 2>/dev/null)" ]; then
+            echo ">>>> INPUT: IMAGES: FOUND: ${SOURCE_IMAGES}: Not empty: OK to use."
+        else
+            echo "**** ERROR: Can't find any images files in: ${MY_SOURCE_IMAGES}, './images', or './data/images' folders! ABORT!"
+            exit 1
+        fi
+    fi
 fi
 echo "INPUT: IMAGES: FOLDER:: ${SOURCE_IMAGES}"
 
