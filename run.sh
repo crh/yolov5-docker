@@ -408,7 +408,7 @@ echo "PORT_MAP=${PORT_MAP}"
 ###################################################
 #### ---- Generate Environment Variables       ----
 ###################################################
-ENV_VARS=""
+ENV_VARS=${ENV_VARS:-" -e HOST_IP=${HOST_IP}" }
 function generateEnvVars_v2() {
     while read line; do
         echo "Line=$line"
