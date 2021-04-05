@@ -255,3 +255,4 @@ fabric.properties
 
 # Customized things
 **/customized
+**/*.out
