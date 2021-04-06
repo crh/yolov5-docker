@@ -36,6 +36,7 @@ SOURCE_IMAGES=./my_images
 ```
 ./run.sh bash
 ```
+The output will be your Host computer directory, "./runs"
 
 ## Start Web-based (Jetty) File Server to view the Results
 ```
