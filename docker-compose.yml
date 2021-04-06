@@ -36,20 +36,9 @@ services:
       #- $HOME/data-docker/yolov5-docker/workspace:/home/developer/workspace
       ## ==== Use current directory as root for mapping Volumes ====
       ## (You need to manually create those child directory: ./data, ./workspace, and others)
-      - ./data:/home/developer/data
+      #- ./data:/home/developer/data
       - ./workspace:/home/developer/workspace
  
-    ## -------------------------------
-    ## -- Change to your specific port
-    ## -------------------------------
-    # ports:
-    #   - "12345:12345"
-
-    ## -----------------------------
-    ## -- Network setup if needed --
-    ## -----------------------------
-    # networks:
-    #  - dev_network
 
   yolov5-fileserver:
     image: openkbs/jetty-fileserver
@@ -68,10 +57,6 @@ services:
     volumes:
       - ./runs:/home/developer/jetty_base
       
-    # Usage:
-    #   docker stack deploy -c stack.yml mongo
-    # or 
-    #   docker-compose -f stack.yml up
 
 #networks:
 #  dev_network:
