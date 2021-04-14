@@ -97,6 +97,13 @@ up: build
 up-fileserver:
 	sudo docker-compose up -d yolov5-fileserver
 
+
+up-mongo: up-mongo-express
+	sudo docker-compose up -d mongo
+
+up-mongo-express: 
+	sudo docker-compose up -d mongo-express
+
 down:
 	sudo docker-compose down
 
