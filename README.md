@@ -1,6 +1,8 @@
 # Yolov5 Docker (Python 3.8 build - CPU default) with Web File Server to view Results
 * Simple BASH commands to Build, or Run.
 * Jetty File Server to use Web Browsers for view the results.
+* MongoDB server to support post processing of outputs from Yolov5
+* MongoDB Express (Web UI) to view/manage the MongoDB data documents (JSON)
 
 ## Build
 ```
