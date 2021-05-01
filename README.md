@@ -4,12 +4,8 @@
 * MongoDB server to support post processing of outputs from Yolov5
 * MongoDB Express (Web UI) to view/manage the MongoDB data documents (JSON)
 
-## Build
-```
-./build.sh
-```
 ## Run (demo)
-* It will download 'yolov5s.pt' on-the-fly to use if not existing.
+It will download 'yolov5s.pt' on-the-fly to use if not existing.
 
 ```
 ./run.sh
@@ -40,6 +36,11 @@ SOURCE_IMAGES=./my_images
 ```
 The output will be your Host computer directory, "./runs"
 
+## Build
+If you like  to build your local image, simply run the build.sh command as below:
+```
+./build.sh
+```
 ## Start Web-based (Jetty) File Server to view the Results
 ```
 make up-fileserver
